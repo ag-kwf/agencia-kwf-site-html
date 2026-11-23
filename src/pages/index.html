@@ -1,0 +1,606 @@
+<!--meta
+{"title": "Agência KWF | Inteligência artificial no funil de aquisição de clientes", "raw_title": true,
+ "description": "Sistema de aquisição de clientes com inteligência artificial para empresas de serviço: funil completo, ferramentas sob medida e consultoria de IA.",
+ "path": "", "nav": "",
+ "preload_img": {"srcset": [["logo-kwf-mono-480.webp", "480w"], ["logo-kwf-mono-640.webp", "640w"], ["logo-kwf-mono.webp", "880w"]], "sizes": "(min-width: 960px) 430px, (min-width: 640px) 300px, 230px"},
+ "schema": [{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Já tive agência e não funcionou. Por que seria diferente?","acceptedAnswer":{"@type":"Answer","text":"Na maioria das vezes o que faltou foi medição, e não esforço. Aqui cada real investido é ligado ao cliente que ele trouxe, num painel que você abre quando quiser. Cuidamos da jornada inteira, do anúncio ao atendimento, e não só das peças."}},
+  {"@type":"Question","name":"Preciso entender de marketing?","acceptedAnswer":{"@type":"Answer","text":"Não. Você acompanha os números no painel e toma as decisões do negócio. A operação fica com a gente."}},
+  {"@type":"Question","name":"Quanto tempo para ver resultado?","acceptedAnswer":{"@type":"Answer","text":"A estrutura fica pronta em cerca de 30 dias. Os primeiros contatos chegam entre 30 e 60 dias, e o resultado passa a ser previsível a partir de 60 a 90 dias."}},
+  {"@type":"Question","name":"A conversa tem algum custo?","acceptedAnswer":{"@type":"Answer","text":"Não. Analisamos a sua aplicação e, se fizer sentido para os dois lados, marcamos uma conversa de 30 minutos, sem compromisso de contratação."}},
+  {"@type":"Question","name":"Funciona para qualquer empresa?","acceptedAnswer":{"@type":"Answer","text":"Não. Trabalhamos com empresas de serviço que faturam a partir de R$100 mil por mês e já investem em marketing, mas não conseguem medir o retorno."}}
+ ]}]}
+-->
+<section class="hero grid-bg">
+  <div class="hero__gridlight" aria-hidden="true"><i></i></div>
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <h1 class="h1">O mercado mudou e o que funcionava ontem <span class="mark">não traz cliente mais.</span></h1>
+      <p class="lead">Anúncio solto, atendimento na mão e relatório no fim do mês ficaram para trás. A KWF implementa Sistema de Aquisição com Inteligência Artificial para entrar cliente novo todo dia.</p>
+      <div class="actions">
+        <a class="btn btn--primary btn--lg" href="#aplicacao">Aplicar para conversar <span class="arrow">→</span></a>
+        <a class="btn btn--ghost" href="#clientes">Ver quem já passou por aqui <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <div class="hero__visual pulse" data-live aria-hidden="true">
+      <span class="pulse__wave"></span>
+      <div class="hero__tilt">
+        <div class="pulse__core">
+          <span class="pulse__orbit"></span>
+          <span class="pulse__orbit pulse__orbit--2"></span>
+          <span class="pulse__back"></span>
+          <span class="pulse__ring"></span>
+          <img class="pulse__text" src="{{root}}assets/img/logo-kwf-texto-480.webp" srcset="{{root}}assets/img/logo-kwf-texto-480.webp 480w, {{root}}assets/img/logo-kwf-texto-640.webp 640w, {{root}}assets/img/logo-kwf-texto.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880">
+          <img class="pulse__mono pulse__mono--depth" style="--z:20" src="{{root}}assets/img/logo-kwf-mono-480.webp" srcset="{{root}}assets/img/logo-kwf-mono-480.webp 480w, {{root}}assets/img/logo-kwf-mono-640.webp 640w, {{root}}assets/img/logo-kwf-mono.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880">
+          <img class="pulse__mono pulse__mono--depth" style="--z:28" src="{{root}}assets/img/logo-kwf-mono-480.webp" srcset="{{root}}assets/img/logo-kwf-mono-480.webp 480w, {{root}}assets/img/logo-kwf-mono-640.webp 640w, {{root}}assets/img/logo-kwf-mono.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880">
+          <img class="pulse__mono pulse__mono--depth" style="--z:36" src="{{root}}assets/img/logo-kwf-mono-480.webp" srcset="{{root}}assets/img/logo-kwf-mono-480.webp 480w, {{root}}assets/img/logo-kwf-mono-640.webp 640w, {{root}}assets/img/logo-kwf-mono.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880">
+          <img class="pulse__mono pulse__mono--depth" style="--z:44" src="{{root}}assets/img/logo-kwf-mono-480.webp" srcset="{{root}}assets/img/logo-kwf-mono-480.webp 480w, {{root}}assets/img/logo-kwf-mono-640.webp 640w, {{root}}assets/img/logo-kwf-mono.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880">
+          <img class="pulse__mono" style="--z:52" src="{{root}}assets/img/logo-kwf-mono-480.webp" srcset="{{root}}assets/img/logo-kwf-mono-480.webp 480w, {{root}}assets/img/logo-kwf-mono-640.webp 640w, {{root}}assets/img/logo-kwf-mono.webp 880w" sizes="(min-width: 960px) 430px, (min-width: 640px) 300px, 230px" alt="" width="880" height="880" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="clientes">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Quem já cresceu com a KWF</h2>
+      <p class="lead">Das maiores operações do digital brasileiro a clínicas, escolas e indústrias que precisavam vender de um jeito novo.</p>
+    </div>
+  </div>
+  <div class="marquee reveal" data-live data-marquee>
+    <div class="marquee__track">
+      <figure class="client"><img src="{{root}}assets/img/logos/Fluency_Academy.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Fluency Academy</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Maira_Cardi.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Maíra Cardi</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Tasso_Lago.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Tasso Lago</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Mari_Tortella.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Mari Tortella</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Kenco_Saude.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Kenco Saúde</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/MapleBear.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Maple Bear</figcaption></figure>
+    </div>
+  </div>
+  <div class="marquee marquee--2 reveal" data-live data-marquee="reverse">
+    <div class="marquee__track">
+      <figure class="client"><img src="{{root}}assets/img/logos/Mottainai_Brasil.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Mottainai Brasil</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Instituto_di_Moda_Burgo.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Istituto di Moda Burgo</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Financial_Move.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Financial Move</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/HalterTech.webp" alt="" width="104" height="104" loading="lazy"><figcaption>HalterTech</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/JF_Ambiental.webp" alt="" width="104" height="104" loading="lazy"><figcaption>JF Ambiental</figcaption></figure>
+      <figure class="client"><img src="{{root}}assets/img/logos/Recicle_Ambiental.webp" alt="" width="104" height="104" loading="lazy"><figcaption>Recicle Ambiental</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="problemas">
+  <div class="container">
+    <div class="leak-head">
+      <div class="section-head reveal">
+        <h2 class="h2">Onde vaza dinheiro no Modelo Antigo</h2>
+        <p class="lead">O que sempre foi feito já não fecha a conta, entenda três sinais de que a sua aquisição ainda roda do jeito antigo.</p>
+      </div>
+      <figure class="leak reveal" data-live>
+        <svg viewBox="0 0 360 320" role="img" aria-label="Animação: contatos entram por cima de um funil furado, a maioria escapa pelos furos e poucos chegam ao fim">
+          <!-- paredes do funil, com quatro furos -->
+          <g class="leak__wall">
+            <path d="M40,30 L320,30"/>
+            <path d="M40,30 L89.5,106.5"/><path d="M100.5,123.5 L120.5,154.5"/><path d="M131.3,171.1 L150,200 L150,264"/>
+            <path d="M320,30 L287,81"/><path d="M276,98 L254,132"/><path d="M243,149 L210,200 L210,264"/>
+          </g>
+          <!-- os furos -->
+          <g class="leak__hole">
+            <path d="M89.5,106.5 L100.5,123.5"/><path d="M120.5,154.5 L131.3,171.1"/>
+            <path d="M287,81 L276,98"/><path d="M254,132 L243,149"/>
+          </g>
+          <!-- contatos que escapam -->
+          <g class="leak__lost">
+            <circle r="5"><animateMotion dur="3.6s" begin="0s" repeatCount="indefinite" path="M105,-10 L105,95 Q104,112 90,118 Q66,130 58,330"/><animate attributeName="opacity" dur="3.6s" begin="0s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.4;0.7;1"/></circle>
+            <circle r="5"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M120,-10 L112,92 Q108,112 90,118 Q62,132 44,330"/><animate attributeName="opacity" dur="3.6s" begin="-1.8s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.4;0.7;1"/></circle>
+            <circle r="5"><animateMotion dur="4.2s" begin="-0.7s" repeatCount="indefinite" path="M150,-10 L150,130 Q148,158 124,166 Q100,176 96,330"/><animate attributeName="opacity" dur="4.2s" begin="-0.7s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.5;0.75;1"/></circle>
+            <circle r="5"><animateMotion dur="4.2s" begin="-2.9s" repeatCount="indefinite" path="M165,-10 L156,128 Q150,158 124,166 Q96,178 84,330"/><animate attributeName="opacity" dur="4.2s" begin="-2.9s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.5;0.75;1"/></circle>
+            <circle r="5"><animateMotion dur="3.4s" begin="-0.3s" repeatCount="indefinite" path="M270,-10 L270,70 Q272,88 286,92 Q306,100 310,330"/><animate attributeName="opacity" dur="3.4s" begin="-0.3s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.35;0.7;1"/></circle>
+            <circle r="5"><animateMotion dur="3.4s" begin="-2.1s" repeatCount="indefinite" path="M250,-10 L262,68 Q270,88 286,92 Q312,102 326,330"/><animate attributeName="opacity" dur="3.4s" begin="-2.1s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.35;0.7;1"/></circle>
+            <circle r="5"><animateMotion dur="4s" begin="-1.2s" repeatCount="indefinite" path="M225,-10 L225,115 Q228,136 250,142 Q272,150 276,330"/><animate attributeName="opacity" dur="4s" begin="-1.2s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.45;0.75;1"/></circle>
+            <circle r="5"><animateMotion dur="4s" begin="-3.3s" repeatCount="indefinite" path="M205,-10 L218,112 Q226,136 250,142 Q276,152 292,330"/><animate attributeName="opacity" dur="4s" begin="-3.3s" repeatCount="indefinite" values="1;1;0.5;0" keyTimes="0;0.45;0.75;1"/></circle>
+          </g>
+          <!-- os poucos que chegam ao fim -->
+          <g class="leak__won">
+            <circle r="5"><animateMotion dur="5.2s" begin="-0.9s" repeatCount="indefinite" path="M185,-10 L181,200 L180,330"/></circle>
+            <circle r="5"><animateMotion dur="5.2s" begin="-3.5s" repeatCount="indefinite" path="M172,-10 L178,200 L180,330"/></circle>
+          </g>
+        </svg>
+        <figcaption>Os contatos entram por cima. A maior parte escapa pelos furos antes de chegar ao fechamento.</figcaption>
+      </figure>
+    </div>
+    <div class="pains-head reveal">
+      <h3 class="pains-head__t">Reconhece algum desses 3 problemas na sua operação?</h3>
+      <p class="pains-head__d">Isso é muito comum em 90% das empresas que conversamos e precisa mudar.</p>
+    </div>
+    <div class="pains">
+      <article class="pain reveal">
+        <div class="pain__img"><img src="{{root}}assets/img/o_balde_furado.webp" alt="" width="600" height="400" loading="lazy"></div>
+        <h3 class="pain__t">O balde furado</h3>
+        <p class="pain__d">O contato chega e some no caminho. O atendimento demora, o retorno é esquecido, a proposta fica sem resposta.</p>
+        <p class="pain__r">Esforço alto, fechamento baixo.</p>
+      </article>
+      <article class="pain reveal" style="--d:140ms">
+        <div class="pain__img"><img src="{{root}}assets/img/o_carro_sem_painel.webp" alt="" width="600" height="400" loading="lazy"></div>
+        <h3 class="pain__t">O carro sem painel</h3>
+        <p class="pain__d">Sem meta e sem número na mão, você dirige no escuro. Não sabe se está acelerando, freando ou parado.</p>
+        <p class="pain__r">Decisão no achismo, mês após mês.</p>
+      </article>
+      <article class="pain reveal" style="--d:280ms">
+        <div class="pain__img"><img src="{{root}}assets/img/o_trabalho_manual.webp" alt="" width="600" height="400" loading="lazy"></div>
+        <h3 class="pain__t">O trabalho manual</h3>
+        <p class="pain__d">Retorno na mão, cadastro atrasado, contato esperando. Tudo depende de alguém lembrar, e alguém sempre esquece.</p>
+        <p class="pain__r">O contato esfria e o concorrente atende primeiro.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">O que muda quando entra um Sistema de Aquisição com IA</h2>
+    </div>
+    <div class="shift">
+      <figure class="panel reveal">
+        <div class="panel__head"><span>Clientes novos nos últimos 30 dias</span><span>Exemplo</span></div>
+        <p class="panel__total"><span data-count="32">32</span><small>clientes, mais de um por dia</small></p>
+        <div class="panel__cols"><span>Origem</span><span>Clientes</span><span>Custo por cliente</span></div>
+        <ul class="panel__rows">
+          <li class="panel__row"><b>Google</b><span class="n">14</span><span class="n">R$ 212</span><span class="panel__track"><i class="panel__fill" style="--w:100%;--d:200ms"></i></span></li>
+          <li class="panel__row"><b>Instagram</b><span class="n">9</span><span class="n">R$ 318</span><span class="panel__track"><i class="panel__fill" style="--w:64%;--d:320ms"></i></span></li>
+          <li class="panel__row"><b>Indicação</b><span class="n">6</span><span class="n">R$ 0</span><span class="panel__track"><i class="panel__fill" style="--w:43%;--d:440ms"></i></span></li>
+          <li class="panel__row"><b>Outros</b><span class="n">3</span><span class="n">R$ 140</span><span class="panel__track"><i class="panel__fill" style="--w:21%;--d:560ms"></i></span></li>
+        </ul>
+        <figcaption class="panel__cap">Ilustração do painel. Os números são de exemplo.</figcaption>
+      </figure>
+      <div class="benefits">
+        <div class="benefit reveal">
+          <p class="benefit__was">Mês bom, mês seco, sem explicação para nenhum dos dois.</p>
+          <h3 class="benefit__t">Clientes chegando todos os dias</h3>
+          <p class="benefit__d">Contatos novos entrando todos os dias, sem depender de indicação ou de sorte.</p>
+        </div>
+        <div class="benefit reveal">
+          <p class="benefit__was">O relatório chega e você não consegue ligar a nenhum cliente.</p>
+          <h3 class="benefit__t">Clareza nos números da sua aquisição</h3>
+          <p class="benefit__d">Quanto custou cada cliente e de onde ele veio, num painel que você abre quando quiser.</p>
+        </div>
+        <div class="benefit reveal">
+          <p class="benefit__was">O contato entra, ninguém responde e ele vai embora.</p>
+          <h3 class="benefit__t">Atendimento Automatizado e Humanizado</h3>
+          <p class="benefit__d">Resposta em minutos, a qualquer hora, com o contato já qualificado para a sua equipe.</p>
+        </div>
+        <div class="benefit reveal">
+          <p class="benefit__was">Tudo feito na mão, dependendo de alguém lembrar.</p>
+          <h3 class="benefit__t">Menos operação na sua mão, tudo mais automático</h3>
+          <p class="benefit__d">A inteligência artificial assume o trabalho repetitivo e você fica com as decisões.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="servicos">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Três Soluções para colocar Sistema na sua aquisição</h2>
+      <p class="lead">Quem ainda vende do jeito de sempre paga mais caro por cada cliente. Estas são as três formas de atualizar a sua operação com a gente.</p>
+    </div>
+    <div class="sols">
+      <article class="sol sol--main reveal">
+        <div class="sol__art art-flow" data-live aria-hidden="true">
+          <svg viewBox="0 0 320 170">
+            <path class="art-flow__path" d="M30,120 C80,120 80,50 130,50 S190,120 240,85 S290,40 300,40"/>
+            <g class="art-flow__dots">
+              <circle r="4"><animateMotion dur="3.2s" repeatCount="indefinite" begin="0s" path="M30,120 C80,120 80,50 130,50 S190,120 240,85 S290,40 300,40"/></circle>
+              <circle r="4"><animateMotion dur="3.2s" repeatCount="indefinite" begin="-1.07s" path="M30,120 C80,120 80,50 130,50 S190,120 240,85 S290,40 300,40"/></circle>
+              <circle r="4"><animateMotion dur="3.2s" repeatCount="indefinite" begin="-2.13s" path="M30,120 C80,120 80,50 130,50 S190,120 240,85 S290,40 300,40"/></circle>
+            </g>
+          </svg>
+          <span class="art-node" style="left:9%;top:70%">Anúncio</span>
+          <span class="art-node art-node--ai" style="left:41%;top:29%">IA no WhatsApp</span>
+          <span class="art-node" style="left:75%;top:50%">Qualificado</span>
+          <span class="art-node art-node--win" style="left:94%;top:23%">Venda</span>
+          <span class="art-pop">+1 cliente</span>
+          <span class="tag">Solução principal</span>
+        </div>
+        <div class="sol__body">
+          <h3 class="sol__t">Sistema de Aquisição de Novos Clientes com IA</h3>
+          <p class="sol__d">O funil inteiro, do anúncio ao fechamento, com IA em cada etapa: atração, atendimento, qualificação e medição.</p>
+          <a class="btn btn--primary btn--sm" href="#aplicacao">Quero este sistema <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="sol reveal" style="--d:120ms">
+        <div class="sol__art art-tools" data-live aria-hidden="true">
+          <div class="art-win art-win--chart"><span class="art-win__t">Dashboard</span><div class="art-mini"><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:70%"></i><i style="--h:86%"></i><i style="--h:100%"></i></div></div>
+          <div class="art-win art-win--agents"><span class="art-win__t">Agentes</span><p><i></i>Atendente</p><p><i></i>Follow-up</p><p><i></i>Analista</p></div>
+          <div class="art-win art-win--cash"><span class="art-win__t">Caixa</span><b>R$ 55.150</b><span class="art-up">▲ 19,8%</span></div>
+        </div>
+        <div class="sol__body">
+          <h3 class="sol__t">Ferramentas para otimizar aquisição e operação</h3>
+          <p class="sol__d">Dashboards com os dados do negócio, equipes de agentes de IA, clones de IA e controles de projeto e financeiro.</p>
+          <a class="btn btn--ghost" href="#ferramentas">Ver exemplos <span class="arrow">→</span></a>
+        </div>
+      </article>
+      <article class="sol reveal" style="--d:240ms">
+        <div class="sol__art art-train" data-live aria-hidden="true">
+          <ul class="art-mods">
+            <li><i></i>Mapeamento do funil de aquisição</li>
+            <li><i></i>Gaps onde a IA gera resultado</li>
+            <li><i></i>Plano de implementação</li>
+          </ul>
+          <div class="art-gaps"><b>3 gaps</b> encontrados</div>
+        </div>
+        <div class="sol__body">
+          <h3 class="sol__t">Consultoria de IA para Empresas</h3>
+          <p class="sol__d">Analisamos a sua aquisição para encontrar os gaps onde um Sistema de Aquisição com IA pode potencializar os resultados.</p>
+          <a class="btn btn--ghost" href="#aplicacao">Quero uma consultoria <span class="arrow">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="aplicacao">
+  <div class="container apply-split">
+    <div class="apply-split__text reveal">
+      <h2 class="h2">Conte como está a sua aquisição hoje</h2>
+      <p class="lead">Analisamos cada aplicação e retornamos pelo WhatsApp com os próximos passos.</p>
+      <ul class="checks apply-split__list">
+        <li><strong>Sem custo</strong> e sem compromisso de contratação</li>
+        <li>Resposta pelo <strong>WhatsApp</strong></li>
+        <li>Leva cerca de <strong>2 minutos</strong></li>
+      </ul>
+    </div>
+    <div class="apply-embed reveal">
+      <iframe src="https://leads.agenciakwf.com.br/site-agenciakwf?kwf_cabecalho=0" width="100%" height="600" loading="lazy" title="Formulário de aplicação da Agência KWF" style="border:0;display:block"></iframe>
+    </div>
+    <script src="https://leads.agenciakwf.com.br/kwf-embed.js" async></script>
+  </div>
+</section>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ico-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2"/></symbol>
+  <symbol id="ico-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v18M16.5 7.5c0-1.7-2-3-4.5-3s-4.5 1.3-4.5 3 2 2.8 4.5 3.3 4.5 1.6 4.5 3.4-2 3-4.5 3-4.5-1.3-4.5-3"/></symbol>
+  <symbol id="ico-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></symbol>
+  <symbol id="ico-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 5v14M9 5a3 3 0 0 0-3 3 3 3 0 0 0-1 5.5A3 3 0 0 0 9 19h3M15 5a3 3 0 0 1 3 3 3 3 0 0 1 1 5.5A3 3 0 0 1 15 19h-3"/></symbol>
+  <symbol id="ico-case" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="7" width="17" height="12" rx="1.6"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12h17"/></symbol>
+  <symbol id="ico-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 19c.6-3 2.8-4.6 5.5-4.6s4.9 1.6 5.5 4.6M15.5 6.2a3 3 0 0 1 0 5.8M17.5 14.6c1.6.6 2.7 2.1 3 4.4"/></symbol>
+  <symbol id="ico-robot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4.5" y="8" width="15" height="11" rx="2.5"/><path d="M12 8V4.5M9.5 13h.01M14.5 13h.01M9.5 16.5h5"/></symbol>
+  <symbol id="ico-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+  <symbol id="ico-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+</svg>
+<section class="section section--alt" id="ferramentas">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Ferramentas que a gente constrói</h2>
+      <p class="lead">Exemplos do que desenvolvemos sob medida, incluindo telas da Central KWF, o sistema que usamos na nossa própria operação. Todos os dados são fictícios.</p>
+    </div>
+    <div class="tools reveal" data-tabs data-live>
+      <div class="tools__nav" role="tablist" aria-label="Exemplos de ferramentas">
+        <button class="tools__tab is-active" type="button" role="tab" id="tool-tab-1" aria-controls="tool-1" aria-selected="true"><span class="tools__name">Dashboard do negócio</span><span class="tools__desc">Investimento, leads, vendas e retorno de cada cliente na mesma tela, atualizados sozinhos.</span></button>
+        <button class="tools__tab" type="button" role="tab" id="tool-tab-2" aria-controls="tool-2" aria-selected="false" tabindex="-1"><span class="tools__name">Equipe de agentes de IA</span><span class="tools__desc">Vários agentes trabalhando sozinhos, cada um numa parte da operação, a qualquer hora.</span></button>
+        <button class="tools__tab" type="button" role="tab" id="tool-tab-3" aria-controls="tool-3" aria-selected="false" tabindex="-1"><span class="tools__name">Clone de IA</span><span class="tools__desc">Um clone seu que grava conteúdo e anúncios, com o seu rosto e a sua voz.</span></button>
+        <button class="tools__tab" type="button" role="tab" id="tool-tab-4" aria-controls="tool-4" aria-selected="false" tabindex="-1"><span class="tools__name">Projetos e financeiro</span><span class="tools__desc">Caixa, contas a pagar e a receber e o resultado de cada projeto.</span></button>
+      </div>
+      <div class="tools__stage">
+        <div class="tools__panel is-active" role="tabpanel" id="tool-1" aria-labelledby="tool-tab-1">
+          <figure class="shot" data-shot>
+            <div class="shot__bar"><i></i><i></i><i></i><span></span></div>
+            <div class="shot__view"><div class="cx" role="img" aria-label="Tela do Intelligence da Central KWF com dados fictícios: investimento, impressões, cliques, CTR e CPC do período, gráfico de investimento contra receita, campanhas e vendas confirmadas">
+              <aside class="cx-side">
+                <img class="cx-logo" src="{{root}}assets/img/central-logo.svg" alt="" width="150" height="105">
+                <div class="cx-ws"><span class="cx-ws__i">S</span><span><b>Sua Empresa</b><small>Projeto ativo</small></span></div>
+                <p class="cx-grp">Clareza</p>
+                <span class="cx-nav"><svg><use href="#ico-grid"/></svg>Dashboard</span>
+                <span class="cx-nav"><svg><use href="#ico-money"/></svg>Financeiro</span>
+                <span class="cx-nav is-on"><svg><use href="#ico-chart"/></svg>Intelligence</span>
+                <span class="cx-sub">Visão geral</span><span class="cx-sub is-on">Dashboards</span><span class="cx-sub">Vendas</span><span class="cx-sub">Conexões</span>
+                <span class="cx-nav"><svg><use href="#ico-brain"/></svg>HUB OS</span>
+                <p class="cx-grp">Implementação</p>
+                <span class="cx-nav"><svg><use href="#ico-case"/></svg>Operações</span>
+                <span class="cx-nav"><svg><use href="#ico-users"/></svg>Leadscan</span>
+                <p class="cx-grp">Aceleração</p>
+                <span class="cx-nav"><svg><use href="#ico-robot"/></svg>Agentes</span>
+              </aside>
+              <div class="cx-main">
+                <div class="cx-top"><span class="cx-crumb"><b>KWF</b> / intelligence</span><span class="cx-search"><svg><use href="#ico-search"/></svg>Buscar comando, lead, projeto…<kbd>Ctrl K</kbd></span></div>
+                <div class="cx-page">
+                  <p class="cx-eye">Intelligence</p>
+                  <p class="cx-h1">Dashboards</p>
+                  <div class="cx-filters">
+                    <span class="cx-select">Clínica Exemplo</span>
+                    <span class="cx-seg"><i class="is-on">Pago + orgânico</i><i>Pago</i><i>Orgânico</i></span>
+                    <span class="cx-seg cx-seg--r"><i>7 dias</i><i>14 dias</i><i class="is-on">30 dias</i><i>90 dias</i><i>Este mês</i></span>
+                  </div>
+                  <div class="cx-strip cx-strip--5">
+                    <div><span>Investimento</span><b>R$ 12.480</b><em class="up">▲ 8,2%</em></div>
+                    <div><span>Impressões</span><b>412.300</b><em class="up">▲ 14,1%</em></div>
+                    <div><span>Cliques</span><b>9.870</b><em class="up">▲ 11,6%</em></div>
+                    <div><span>CTR</span><b>2,39%</b><em class="up">▲ 0,4%</em></div>
+                    <div><span>CPC</span><b>R$ 1,26</b><em class="up">▼ 2,9%</em></div>
+                  </div>
+                  <div class="cx-cols">
+                    <div class="cx-stack">
+                      <div class="cx-panel">
+                        <p class="cx-ph">Investimento x receita<span class="cx-legend"><i class="g"></i>Investido<i class="v"></i>Receita</span></p>
+                        <div class="cx-bars">
+                          <span style="--a:32%;--b:58%"></span><span style="--a:36%;--b:44%"></span><span style="--a:30%;--b:66%"></span><span style="--a:40%;--b:52%"></span><span style="--a:38%;--b:74%"></span><span style="--a:42%;--b:61%"></span><span style="--a:35%;--b:80%"></span><span style="--a:44%;--b:70%"></span><span style="--a:40%;--b:88%"></span><span style="--a:46%;--b:76%"></span><span style="--a:43%;--b:94%"></span><span style="--a:48%;--b:100%"></span>
+                        </div>
+                      </div>
+                      <div class="cx-panel">
+                        <p class="cx-ph">Campanhas<span class="cx-count">3</span></p>
+                        <div class="cx-table">
+                          <div class="cx-tr cx-th"><span>Campanha</span><span>Investido</span><span>Resultados</span><span>CPL real</span><span>ROAS</span></div>
+                          <div class="cx-tr"><span><i class="cx-pf cx-pf--m">M</i>Captação · Avaliação gratuita</span><span>R$ 6.120</span><span>214</span><span>R$ 28,60</span><span class="up">5,4x</span></div>
+                          <div class="cx-tr"><span><i class="cx-pf cx-pf--g">G</i>Pesquisa · Implante dentário</span><span>R$ 4.380</span><span>131</span><span>R$ 33,44</span><span class="up">4,9x</span></div>
+                          <div class="cx-tr"><span><i class="cx-pf cx-pf--m">M</i>Remarketing · Depoimentos</span><span>R$ 1.980</span><span>58</span><span>R$ 34,14</span><span class="up">3,7x</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="cx-stack">
+                      <div class="cx-panel">
+                        <p class="cx-ph">Vendas e retorno</p>
+                        <div class="cx-strip cx-strip--2">
+                          <div><span>Compras</span><b>48</b></div>
+                          <div><span>Receita</span><b class="v">R$ 61.920</b></div>
+                          <div><span>ROAS</span><b>4,96x</b></div>
+                          <div class="acc"><span>Vendas confirmadas</span><b class="v">44</b></div>
+                        </div>
+                        <div class="cx-prog"><span>41 de 44 vendas com campanha</span><i style="--w:93%"></i></div>
+                      </div>
+                      <div class="cx-panel">
+                        <p class="cx-ph">Leads: reportado x capturado<span class="cx-ok">82% de captura</span></p>
+                        <div class="cx-strip cx-strip--2">
+                          <div><span>Leads reportados</span><b>491</b></div>
+                          <div class="acc"><span>Leads capturados</span><b class="v">403</b></div>
+                          <div><span>CPL reportado</span><b>R$ 25,42</b></div>
+                          <div><span>CPL real</span><b>R$ 30,97</b></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+            <figcaption>Tela do Intelligence da Central KWF. Dados fictícios.</figcaption>
+          </figure>
+        </div>
+        <div class="tools__panel" role="tabpanel" id="tool-2" aria-labelledby="tool-tab-2">
+          <div class="mock">
+            <div class="mock__head"><span>Equipe de agentes · trabalhando agora</span><span class="mock__live"><i class="dot dot--pulse"></i>6 agentes ativos</span></div>
+            <div class="crew" data-crew>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">AT</span><b>Atendente</b><span class="crew__n" data-n="47">47</span></div><p class="crew__task" data-tasks="Respondendo Ana pelo WhatsApp|Enviando horários para Carlos|Tirando dúvida sobre valores|Respondendo Juliana às 23h">Respondendo Ana pelo WhatsApp</p><span class="crew__bar"><i></i></span></div>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">QL</span><b>Qualificador</b><span class="crew__n" data-n="18">18</span></div><p class="crew__task" data-tasks="Pontuando contato de Ana: quente|Checando orçamento de Carlos|Marcando Juliana como pronta|Separando 3 contatos para a equipe">Pontuando contato de Ana: quente</p><span class="crew__bar"><i></i></span></div>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">AG</span><b>Agendador</b><span class="crew__n" data-n="9">9</span></div><p class="crew__task" data-tasks="Marcando reunião com Ana às 10h|Confirmando visita de Paulo|Remarcando conversa de Bia|Enviando lembrete de amanhã">Marcando reunião com Ana às 10h</p><span class="crew__bar"><i></i></span></div>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">FU</span><b>Follow-up</b><span class="crew__n" data-n="23">23</span></div><p class="crew__task" data-tasks="Retomando Marcos, parado há 3 dias|Enviando proposta revisada a Bia|Lembrando Paulo do orçamento|Reativando contatos de outubro">Retomando Marcos, parado há 3 dias</p><span class="crew__bar"><i></i></span></div>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">CT</span><b>Conteúdo</b><span class="crew__n" data-n="6">6</span></div><p class="crew__task" data-tasks="Escrevendo legenda do Reels|Montando roteiro de anúncio|Gerando 3 variações de título|Agendando post de sexta">Escrevendo legenda do Reels</p><span class="crew__bar"><i></i></span></div>
+              <div class="crew__card"><div class="crew__top"><span class="crew__id">AN</span><b>Analista</b><span class="crew__n" data-n="4">4</span></div><p class="crew__task" data-tasks="Comparando custo por cliente da semana|Lendo campanhas do Google|Fechando relatório de segunda|Avisando: anúncio B saiu caro">Comparando custo por cliente da semana</p><span class="crew__bar"><i></i></span></div>
+            </div>
+            <ul class="crew__log" data-crew-log aria-hidden="true">
+              <li><time>14:02</time>Qualificador enviou Ana para a equipe comercial</li>
+              <li><time>14:01</time>Atendente respondeu Carlos em 40 segundos</li>
+              <li><time>13:58</time>Agendador marcou reunião com Paulo para amanhã</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tools__panel" role="tabpanel" id="tool-3" aria-labelledby="tool-tab-3">
+          <div class="mock">
+            <div class="mock__head"><span>Clone de IA · estúdio de conteúdo</span><span>Exemplo</span></div>
+            <div class="clone">
+              <div class="clone__phone">
+                <img src="{{root}}assets/img/clone-ia.webp" alt="Clone de IA do fundador gravando um vídeo" width="540" height="955" loading="lazy">
+                <span class="clone__rec"><i></i>Gerando com IA</span>
+                <span class="clone__scan" aria-hidden="true"></span>
+                <p class="clone__cap" data-captions="Você ainda responde cliente na mão?|O mercado mudou.|Quem atende em minutos fecha primeiro.|Comenta SISTEMA que eu te explico.">Você ainda responde cliente na mão?</p>
+              </div>
+              <div class="clone__side">
+                <p class="clone__lead">O clone grava conteúdo e anúncios com o seu rosto e a sua voz, sem você precisar ligar a câmera.</p>
+                <ul class="clone__queue">
+                  <li class="clone__item is-run"><div><b>Anúncio · Oferta de dezembro</b><span>Formato 9:16 · 32 s</span></div><span class="clone__st" data-progress>Gerando 64%</span><span class="clone__bar"><i></i></span></li>
+                  <li class="clone__item is-done"><div><b>Reels · 3 erros no atendimento</b><span>Formato 9:16 · 48 s</span></div><span class="clone__st">Pronto</span></li>
+                  <li class="clone__item is-done"><div><b>Stories · Bastidores da semana</b><span>Formato 9:16 · 15 s</span></div><span class="clone__st">Pronto</span></li>
+                  <li class="clone__item"><div><b>Vídeo de boas-vindas</b><span>Formato 16:9 · 1 min</span></div><span class="clone__st clone__st--q">Na fila</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tools__panel" role="tabpanel" id="tool-4" aria-labelledby="tool-tab-4">
+          <figure class="shot" data-shot>
+            <div class="shot__bar"><i></i><i></i><i></i><span></span></div>
+            <div class="shot__view"><div class="cx" role="img" aria-label="Tela do Financeiro da Central KWF com dados fictícios: avisos do que pede atenção, receita, despesa, saldo, metas do mês, evolução mensal e projetos financeiros">
+              <aside class="cx-side">
+                <img class="cx-logo" src="{{root}}assets/img/central-logo.svg" alt="" width="150" height="105">
+                <div class="cx-ws"><span class="cx-ws__i">S</span><span><b>Sua Empresa</b><small>Projeto ativo</small></span></div>
+                <p class="cx-grp">Clareza</p>
+                <span class="cx-nav"><svg><use href="#ico-grid"/></svg>Dashboard</span>
+                <span class="cx-nav is-on"><svg><use href="#ico-money"/></svg>Financeiro</span>
+                <span class="cx-sub is-on">Dashboard</span><span class="cx-sub">Transações</span><span class="cx-sub">Projetos e Metas</span>
+                <span class="cx-nav"><svg><use href="#ico-chart"/></svg>Intelligence</span>
+                <span class="cx-nav"><svg><use href="#ico-brain"/></svg>HUB OS</span>
+                <p class="cx-grp">Implementação</p>
+                <span class="cx-nav"><svg><use href="#ico-case"/></svg>Operações</span>
+                <span class="cx-nav"><svg><use href="#ico-users"/></svg>Leadscan</span>
+                <p class="cx-grp">Aceleração</p>
+                <span class="cx-nav"><svg><use href="#ico-robot"/></svg>Agentes</span>
+              </aside>
+              <div class="cx-main">
+                <div class="cx-top"><span class="cx-crumb"><b>KWF</b> / financeiro</span><span class="cx-search"><svg><use href="#ico-search"/></svg>Buscar comando, lead, projeto…<kbd>Ctrl K</kbd></span></div>
+                <div class="cx-page">
+                  <p class="cx-eye">Financeiro</p>
+                  <p class="cx-h1">Dashboard</p>
+                  <div class="cx-alerts">
+                    <div class="cx-alert cx-alert--r"><svg><use href="#ico-warn"/></svg><span><b>2 recebimentos vencidos</b><small>Clientes com mais de 5 dias de atraso</small></span><em>R$ 8.400</em></div>
+                    <div class="cx-alert cx-alert--g"><svg><use href="#ico-warn"/></svg><span><b>3 contas vencem nos próximos 7 dias</b><small>Aluguel, ferramentas e freelancer</small></span><em>R$ 5.320</em></div>
+                  </div>
+                  <div class="cx-strip cx-strip--5">
+                    <div class="acc"><span>Receita</span><b class="v">R$ 96.400</b><em class="up">+12,4% vs ant.</em></div>
+                    <div><span>Despesa</span><b class="r">R$ 41.250</b><em>+3,1% vs ant.</em></div>
+                    <div><span>Saldo</span><b class="v">R$ 55.150</b><em class="up">+19,8% vs ant.</em></div>
+                    <div><span>Meta de receita</span><b>78%</b><i class="cx-meter" style="--w:78%"></i><em>R$ 96 mil / R$ 124 mil</em></div>
+                    <div><span>Limite de despesa</span><b>64%</b><i class="cx-meter" style="--w:64%"></i><em>R$ 41 mil / R$ 65 mil</em></div>
+                  </div>
+                  <div class="cx-cols cx-cols--fin">
+                    <div class="cx-panel">
+                      <p class="cx-ph">Evolução mensal</p>
+                      <svg class="cx-area" viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">
+                        <defs><linearGradient id="cxa" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#C0C0C0" stop-opacity=".3"/><stop offset="1" stop-color="#C0C0C0" stop-opacity="0"/></linearGradient></defs>
+                        <path d="M0,120 C40,112 60,104 80,106 C110,108 130,86 160,80 C190,74 210,82 240,64 C270,46 300,52 330,36 C355,24 380,20 400,14 L400,150 L0,150 Z" fill="url(#cxa)"/>
+                        <path class="cx-line" d="M0,120 C40,112 60,104 80,106 C110,108 130,86 160,80 C190,74 210,82 240,64 C270,46 300,52 330,36 C355,24 380,20 400,14" fill="none" stroke="#C0C0C0" stroke-width="2" vector-effect="non-scaling-stroke"/>
+                      </svg>
+                      <div class="cx-months"><span>Jun</span><span>Jul</span><span>Ago</span><span>Set</span><span>Out</span><span>Nov</span></div>
+                    </div>
+                    <div class="cx-projs">
+                      <div class="cx-proj"><p><b>Implantação do funil · Clínica</b><i class="cx-pill">Ativo</i></p><dl><div><dt>Custos</dt><dd class="r">R$ 7.800</dd></div><div><dt>Receitas</dt><dd class="v">R$ 24.000</dd></div><div><dt>Saldo realizado</dt><dd class="v">R$ 16.200</dd></div><div><dt>ROAS</dt><dd class="gd">3,08x</dd></div></dl><small>6 itens · 2 pendentes</small></div>
+                      <div class="cx-proj"><p><b>Agentes de IA · Escola</b><i class="cx-pill">Ativo</i></p><dl><div><dt>Custos</dt><dd class="r">R$ 4.200</dd></div><div><dt>Receitas</dt><dd class="v">R$ 15.600</dd></div><div><dt>Saldo realizado</dt><dd class="v">R$ 11.400</dd></div><div><dt>ROAS</dt><dd class="gd">3,71x</dd></div></dl><small>4 itens · 1 pendente</small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+            <figcaption>Tela do Financeiro da Central KWF. Dados fictícios.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div class="tools__more reveal">
+      <p class="lead">E muito mais. Se o gargalo da sua operação é outro, a gente desenha a ferramenta para ele.</p>
+      <a class="btn btn--primary btn--lg" href="#aplicacao">Aplicar para conversar <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Do primeiro contato à indicação</h2>
+      <p class="lead">Cuidamos da jornada inteira que transforma um desconhecido em cliente, e um cliente em fonte de novos clientes.</p>
+    </div>
+    <div class="butterfly reveal" data-live aria-hidden="true">
+      <svg viewBox="0 0 1000 220" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="bf" x1="0" x2="1"><stop offset="0" stop-color="#F5F5F5" stop-opacity=".08"/><stop offset=".5" stop-color="#139559" stop-opacity=".35"/><stop offset="1" stop-color="#F5F5F5" stop-opacity=".08"/></linearGradient>
+          <linearGradient id="bfl" x1="0" x2="1"><stop offset="0" stop-color="#CDA066"/><stop offset=".5" stop-color="#1FC27A"/><stop offset="1" stop-color="#CDA066"/></linearGradient>
+        </defs>
+        <path d="M0,10 C250,10 380,85 500,85 C620,85 750,10 1000,10 L1000,210 C750,210 620,135 500,135 C380,135 250,210 0,210 Z" fill="url(#bf)"/>
+        <path d="M0,10 C250,10 380,85 500,85 C620,85 750,10 1000,10" fill="none" stroke="rgba(245,245,245,.25)" vector-effect="non-scaling-stroke"/>
+        <path d="M0,210 C250,210 380,135 500,135 C620,135 750,210 1000,210" fill="none" stroke="rgba(245,245,245,.25)" vector-effect="non-scaling-stroke"/>
+        <g stroke="rgba(245,245,245,.12)" vector-effect="non-scaling-stroke"><line x1="200" y1="0" x2="200" y2="220"/><line x1="400" y1="0" x2="400" y2="220"/><line x1="600" y1="0" x2="600" y2="220"/><line x1="800" y1="0" x2="800" y2="220"/></g>
+        <g class="flow" stroke="url(#bfl)">
+          <path d="M0,50 C250,50 380,97 500,97 C620,97 750,50 1000,50" vector-effect="non-scaling-stroke"/>
+          <path d="M0,110 L1000,110.01" vector-effect="non-scaling-stroke"/>
+          <path d="M0,170 C250,170 380,123 500,123 C620,123 750,170 1000,170" vector-effect="non-scaling-stroke"/>
+        </g>
+      </svg>
+    </div>
+    <ol class="journey">
+      <li class="reveal"><span class="journey__n">01</span><h3 class="journey__t">Atrair</h3><p class="journey__d">As pessoas certas conhecem a sua empresa.</p></li>
+      <li class="reveal" style="--d:120ms"><span class="journey__n">02</span><h3 class="journey__t">Converter</h3><p class="journey__d">Todo contato é respondido e qualificado.</p></li>
+      <li class="reveal is-key" style="--d:240ms"><span class="journey__n">03</span><h3 class="journey__t">Fechar</h3><p class="journey__d">Sua equipe conversa com quem está pronto.</p></li>
+      <li class="reveal" style="--d:360ms"><span class="journey__n">04</span><h3 class="journey__t">Reter</h3><p class="journey__d">O cliente fica e volta a comprar.</p></li>
+      <li class="reveal" style="--d:480ms"><span class="journey__n">05</span><h3 class="journey__t">Indicar</h3><p class="journey__d">Quem comprou traz novos clientes.</p></li>
+    </ol>
+    <p class="journey__foot reveal">Cada etapa é medida, do primeiro clique à venda.</p>
+  </div>
+</section>
+
+<section class="section section--alt" id="sobre">
+  <div class="container split split--bio">
+    <div class="bento">
+      <figure class="bento__item bento__item--tall reveal"><img src="{{root}}assets/img/bio-evento.webp" alt="Fundador da Agência KWF em evento do mercado digital" width="428" height="552" loading="lazy"></figure>
+      <figure class="bento__item reveal" style="--d:80ms"><img src="{{root}}assets/img/bio-equipe.webp" alt="Equipe reunida em imersão" width="404" height="243" loading="lazy"></figure>
+      <figure class="bento__item reveal" style="--d:160ms"><img src="{{root}}assets/img/bio-turma.webp" alt="Turma reunida em evento à noite" width="488" height="203" loading="lazy"></figure>
+      <figure class="bento__item reveal" style="--d:240ms"><img src="{{root}}assets/img/bio-pinkrun.webp" alt="Equipe da KWF na Kenco Pink Run" width="405" height="242" loading="lazy"></figure>
+      <figure class="bento__item reveal" style="--d:320ms"><img src="{{root}}assets/img/bio-rio.webp" alt="Agência KWF no Rio Innovation Week" width="488" height="203" loading="lazy"></figure>
+    </div>
+    <div class="reveal">
+      <h2 class="h2">Agência KWF</h2>
+      <p class="bio-sub">Know What to Focus</p>
+      <p class="lead mt-24">Nascemos liderando campanhas para algumas das maiores operações do digital brasileiro.</p>
+      <p class="body mt-16">Hoje levamos esse conhecimento para empresas de serviço que querem crescer com método, unindo estratégia de marketing e inteligência artificial para que cada real investido tenha retorno visível.</p>
+      <div class="bio-stats">
+        <div class="number"><span class="number__v">R$<span data-count="100">100</span><small>mi</small></span><span class="number__l">faturados em campanhas</span></div>
+        <div class="number"><span class="number__v"><span data-count="2">2</span><small>mi</small></span><span class="number__l">de contatos captados</span></div>
+        <div class="number"><span class="number__v"><span data-count="100">100</span><small>+</small></span><span class="number__l">campanhas lideradas</span></div>
+        <div class="number"><span class="number__v"><span data-count="6">6</span><small>anos</small></span><span class="number__l">de operação no digital</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Conteúdo para quem decide</h2>
+    </div>
+    <div class="grid grid--3">
+{{posts_recent}}
+    </div>
+    <div class="actions actions--center mt-48 reveal">
+      <a class="btn btn--secondary" href="{{root}}blog/">Ver todos os artigos <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="para-quem">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Para quem é</h2>
+      <p class="lead">Preferimos dizer antes da conversa, para ninguém perder tempo.</p>
+    </div>
+    <div class="fit">
+      <div class="fit__col reveal">
+        <h3 class="fit__t">Faz sentido se</h3>
+        <ul class="checks">
+          <li>Sua empresa é de serviço e fatura <strong>a partir de R$100 mil por mês</strong>.</li>
+          <li>Você já investe em marketing, mas <strong>não consegue medir o que voltou</strong>.</li>
+          <li>Quer crescer com método e decidir olhando para números.</li>
+        </ul>
+      </div>
+      <div class="fit__col reveal">
+        <h3 class="fit__t">Ainda não é o momento se</h3>
+        <ul class="checks crosses">
+          <li>O negócio está começando e ainda não tem clientes pagando.</li>
+          <li>Você procura só posts ou só anúncios, sem mexer no atendimento e na medição.</li>
+          <li>Espera resultado em poucos dias.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="duvidas">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <h2 class="h2">Dúvidas frequentes</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Já tive agência e não funcionou. Por que seria diferente?</summary>
+        <p class="faq__a">Na maioria das vezes o que faltou foi medição, e não esforço. Aqui cada real investido é ligado ao cliente que ele trouxe, num painel que você abre quando quiser. Cuidamos da jornada inteira, do anúncio ao atendimento, e não só das peças.</p>
+      </details>
+      <details>
+        <summary>Preciso entender de marketing?</summary>
+        <p class="faq__a">Não. Você acompanha os números no painel e toma as decisões do negócio. A operação fica com a gente.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo para ver resultado?</summary>
+        <p class="faq__a">A estrutura fica pronta em cerca de 30 dias. Os primeiros contatos chegam entre 30 e 60 dias, e o resultado passa a ser previsível a partir de 60 a 90 dias.</p>
+      </details>
+      <details>
+        <summary>A conversa tem algum custo?</summary>
+        <p class="faq__a">Não. Analisamos a sua aplicação e, se fizer sentido para os dois lados, marcamos uma conversa de 30 minutos, sem compromisso de contratação.</p>
+      </details>
+      <details>
+        <summary>Funciona para qualquer empresa?</summary>
+        <p class="faq__a">Não. Trabalhamos com empresas de serviço que faturam a partir de R$100 mil por mês e já investem em marketing, mas não conseguem medir o retorno.</p>
+      </details>
+    </div>
+    <div class="actions actions--center mt-48 reveal">
+      <a class="btn btn--primary btn--lg" href="#aplicacao">Aplicar para conversar <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>

@@ -15,31 +15,28 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          node-version: '20'
-          cache: 'npm'
+          python-version: '3.12'
 
-      - name: Install dependencies
-        run: npm ci
-
+      # O site é HTML estático: build.py junta src/ e gera a pasta site/
       - name: Build static site
-        run: npm run build
+        run: python build.py
 
       - name: Add cPanel deploy config
         run: |
-          cat > ./out/.cpanel.yml << 'EOF'
+          cat > ./site/.cpanel.yml << 'CPANEL'
           ---
           deployment:
             tasks:
               - export DEPLOYPATH=/home2/saiufa76/agenciakwf.com.br/
               - /bin/cp -R * $DEPLOYPATH
-          EOF
+          CPANEL
 
       - name: Deploy to branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./out
+          publish_dir: ./site
           publish_branch: deploy

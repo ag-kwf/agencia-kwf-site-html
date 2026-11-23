@@ -1,0 +1,44 @@
+# Agência KWF
+
+> A Agência KWF (K.W.F Assessoria e Serviços Digitais Ltda, Itaguaí, RJ, Brasil) implementa sistemas de aquisição de clientes com inteligência artificial para empresas de serviço. O foco é colocar IA no funil inteiro, do anúncio ao fechamento, com cada cliente medido da origem à venda. Lema: "Know What to Focus".
+
+A KWF nasceu liderando campanhas para grandes operações do digital brasileiro e hoje leva esse método para empresas de serviço que querem crescer com previsibilidade. Números da operação: R$100 milhões faturados em campanhas, 2 milhões de contatos captados, mais de 100 campanhas lideradas e 6 anos de operação no digital.
+
+## Soluções
+
+- [Sistema de Aquisição de Novos Clientes com IA](https://agenciakwf.com.br/#servicos): solução principal. Implantação do funil completo com IA em cada etapa: atração com campanhas ligadas à oferta, atendimento por agente de IA no WhatsApp a qualquer hora, qualificação e entrega do contato pronto para a equipe comercial, e medição de cada cliente da origem à venda.
+- [Ferramentas para otimizar aquisição e operação](https://agenciakwf.com.br/#ferramentas): desenvolvimento sob medida de dashboards com os dados do negócio, equipes de agentes de IA, clones de IA para gravar conteúdo e anúncios, e controles de projeto e financeiro.
+- [Consultoria de IA para Empresas](https://agenciakwf.com.br/#servicos): análise da aquisição de clientes da empresa para encontrar os gaps onde um Sistema de Aquisição com IA pode potencializar os resultados, com plano de implementação.
+
+## Como funciona
+
+- [Do primeiro contato à indicação](https://agenciakwf.com.br/#como-funciona): a jornada em cinco etapas (atrair, converter, fechar, reter e indicar), com cada etapa medida do primeiro clique à venda.
+
+## Para quem é
+
+- Empresas de serviço que faturam a partir de R$100 mil por mês, já investem em marketing e não conseguem medir o retorno.
+- Não é indicado para negócios que ainda não têm clientes pagando, para quem procura só posts ou só anúncios, ou para quem espera resultado em poucos dias.
+- Prazos típicos: estrutura pronta em cerca de 30 dias, primeiros contatos entre 30 e 60 dias e resultado previsível a partir de 60 a 90 dias.
+
+## Clientes
+
+Fluency Academy, Maíra Cardi, Tasso Lago, Mari Tortella, Kenco Saúde, Maple Bear, Mottainai Brasil, Istituto di Moda Burgo, Financial Move, HalterTech, JF Ambiental e Recicle Ambiental.
+
+## Artigos
+
+- [Por que meu custo por cliente sobe todo mês?](https://agenciakwf.com.br/blog/custo-por-cliente-sobe-todo-mes/): o custo por cliente sobe quando as peças do marketing rodam soltas e ninguém lê esse número toda semana.
+- [Marketing está caro ou está sem medição?](https://agenciakwf.com.br/blog/marketing-esta-caro-ou-sem-medicao/): por que "marketing caro" costuma ser falta de medição do custo por cliente.
+- [Como usar IA para responder contatos fora do horário?](https://agenciakwf.com.br/blog/ia-responder-contatos-fora-do-horario/): primeira resposta em menos de 1 minuto, qualificação e registro automático.
+
+## Contato
+
+- [Aplicar para conversar](https://agenciakwf.com.br/#aplicacao): formulário de aplicação; a equipe responde pelo WhatsApp. A conversa não tem custo.
+- E-mail: {{CONTATO_EMAIL}}
+- Instagram: https://www.instagram.com/agenciakwf/
+- LinkedIn: https://www.linkedin.com/company/agenciakwf/
+
+## Optional
+
+- [Blog](https://agenciakwf.com.br/blog/)
+- [Política de Privacidade](https://agenciakwf.com.br/politica-privacidade/)
+- [Termo de Uso](https://agenciakwf.com.br/termo-de-uso/)

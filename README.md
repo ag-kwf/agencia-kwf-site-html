@@ -1,73 +1,33 @@
-# Welcome to your Lovable project
+# Site institucional da Agência KWF
 
-## Project info
+Site estático em HTML e CSS, construído sobre o Design System KWF ("Stealth Architect").
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Estrutura
 
-## How can I edit this code?
+- `site/` é o site pronto para publicar. Suba o conteúdo dessa pasta na raiz do domínio.
+- `src/pages/` tem o conteúdo de cada página (home única com Clientes, Serviços, Como funciona, Sobre e Aplicação, mais Blog, páginas legais e 404).
+- `src/blog/` tem os artigos do blog, um arquivo por artigo.
+- `build.py` junta conteúdo, cabeçalho, rodapé e SEO e gera a pasta `site/`.
 
-There are several ways of editing your application.
+## Como editar
 
-**Use Lovable**
+1. Altere o arquivo em `src/pages/` ou `src/blog/`.
+2. Rode `python3 build.py`.
+3. Publique a pasta `site/`.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Para um artigo novo, copie um arquivo de `src/blog/`, troque o bloco `<!--meta ... -->` (título, descrição, `path`, data, categoria, capa) e o texto. O índice do blog, a home e o `sitemap.xml` se atualizam sozinhos. As capas ficam em `site/assets/img/` no tamanho 1200 × 675.
 
-Changes made via Lovable will be committed automatically to this repo.
+## Antes de publicar
 
-**Use your preferred IDE**
+- Conferir o domínio em `SITE_URL` no `build.py`. O formulário de aplicação é o embed do Leadscan (`leads.agenciakwf.com.br/site-agenciakwf`) e o envio dispara o evento `form_submit` no GTM.
+- As páginas legais citam sede em Angra dos Reis e e-mails `@agenciakwf.com.br`, enquanto o CNPJ é de Itaguaí. Alinhar antes de subir.
+- Hospedagem: qualquer host estático serve (Hostinger, Cloudflare Pages, Netlify, Vercel). Configure `404.html` como página de erro.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Publicação
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **Site no ar:** Hostinger, domínio `agenciakwf.com.br`. Os arquivos da pasta `site/` vão para `public_html` um por um, sem apagar as pastas dos subdomínios `central/` e `kencosaude/`.
+- **GitHub Actions:** cada push na `main` roda `python build.py` e publica `site/` no branch `deploy` (com o `.cpanel.yml` herdado do site antigo).
 
-Follow these steps:
+## Para ver no computador
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Dentro de `site/`, rode `python -m http.server 8000` e abra `http://localhost:8000`.
