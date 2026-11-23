@@ -1,15 +1,15 @@
-name: Build and Deploy
+name: Build
 
+# Confere a cada push na main que o site continua gerando sem erro.
+# A publicação é feita na Hostinger, fora desta automação.
 on:
   push:
     branches:
       - main
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
       - name: Checkout code
@@ -23,20 +23,3 @@ jobs:
       # O site é HTML estático: build.py junta src/ e gera a pasta site/
       - name: Build static site
         run: python build.py
-
-      - name: Add cPanel deploy config
-        run: |
-          cat > ./site/.cpanel.yml << 'CPANEL'
-          ---
-          deployment:
-            tasks:
-              - export DEPLOYPATH=/home2/saiufa76/agenciakwf.com.br/
-              - /bin/cp -R * $DEPLOYPATH
-          CPANEL
-
-      - name: Deploy to branch
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./site
-          publish_branch: deploy

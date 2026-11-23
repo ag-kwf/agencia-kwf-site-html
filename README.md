@@ -26,7 +26,7 @@ Para um artigo novo, copie um arquivo de `src/blog/`, troque o bloco `<!--meta .
 ## Publicação
 
 - **Site no ar:** Hostinger, domínio `agenciakwf.com.br`. Os arquivos da pasta `site/` vão para `public_html` um por um, sem apagar as pastas dos subdomínios `central/` e `kencosaude/`.
-- **GitHub Actions:** cada push na `main` roda `python build.py` e publica `site/` no branch `deploy` (com o `.cpanel.yml` herdado do site antigo).
+- **GitHub Actions:** cada push na `main` roda `python build.py` só para conferir que o site gera sem erro. Não publica nada.
 
 ## Para ver no computador
 
