@@ -32,9 +32,9 @@ OUT = ROOT / "site"
 
 NAV = [
     ("clientes", "Clientes", "#clientes"),
+    ("como-funciona", "Como funciona", "#como-funciona"),
     ("servicos", "Serviços", "#servicos"),
     ("ferramentas", "Ferramentas", "#ferramentas"),
-    ("como-funciona", "Como funciona", "#como-funciona"),
     ("sobre", "Sobre", "#sobre"),
     ("blog", "Blog", "blog/"),
 ]
@@ -72,9 +72,12 @@ def rel_root(path):
     return "../" * depth if depth else "./"
 
 
+AC = ' aria-current="page"'
+
+
 def header(active, r):
     links = "\n".join(
-        f'        <a href="{r}{href}"{" aria-current=\"page\"" if key == active else ""}>{label}</a>'
+        f'        <a href="{r}{href}"{AC if key == active else ""}>{label}</a>'
         for key, label, href in NAV
     )
     mlinks = "\n".join(f'    <a href="{r}{href}">{label}</a>' for key, label, href in NAV)
@@ -108,15 +111,15 @@ def footer(r):
     <div class="footer__grid">
       <div>
         <a class="brand" href="{r}"><img src="{r}assets/img/logo-kwf.webp" alt="" width="40" height="40" loading="lazy"><span class="brand__txt"><span class="brand__name">Agência KWF</span><span class="brand__tag">Know What to Focus</span></span></a>
-        <p class="small mt-16" style="max-width:340px">Inteligência artificial no funil de aquisição de empresas de serviço que querem crescer com previsibilidade.</p>
+        <p class="small mt-16" style="max-width:340px">Inteligência artificial no funil de aquisição de empresas que querem crescer com previsibilidade.</p>
       </div>
       <div>
         <p class="footer__t">A KWF</p>
         <ul>
           <li><a href="{r}#clientes">Clientes</a></li>
+          <li><a href="{r}#como-funciona">Como funciona</a></li>
           <li><a href="{r}#servicos">Serviços</a></li>
           <li><a href="{r}#ferramentas">Ferramentas</a></li>
-          <li><a href="{r}#como-funciona">Como funciona</a></li>
           <li><a href="{r}#sobre">Sobre</a></li>
         </ul>
       </div>
@@ -179,7 +182,7 @@ def org_schema():
         "url": SITE_URL,
         "logo": f"{SITE_URL}/icon-512.png",
         "image": f"{SITE_URL}/assets/img/og-kwf.jpg",
-        "description": "Implementa sistemas de aquisição de clientes com inteligência artificial para empresas de serviço.",
+        "description": "Implementa sistemas de aquisição de clientes com inteligência artificial para empresas que já investem em marketing.",
         "sameAs": PERFIS,
         "address": {"@type": "PostalAddress", "addressLocality": "Itaguaí", "addressRegion": "RJ", "addressCountry": "BR"},
         "founder": {"@type": "Person", "name": "Mauricio Yudi"},

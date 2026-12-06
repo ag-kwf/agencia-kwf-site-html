@@ -1374,3 +1374,9 @@ html:not(.is-ready) .hero *, html:not(.is-ready) .hero *::before, html:not(.is-r
 .art-gaps { white-space: nowrap; }
 @media (min-width: 768px) { .sol--main .sol__body { justify-content: flex-start; padding: 24px 26px 28px; } }
 @media (min-width: 640px) and (max-width: 899px) { .sol--main .sol__body { padding: 24px 26px 28px; } }
+
+/* otimizações 2026-12-06 */
+.hero__prazo{opacity:.75}
+.sol__for{margin-top:12px;font-size:.95rem;opacity:.9;margin-bottom:16px}
+.journey__e{margin-top:10px;font-size:.85rem;color:#1FC27A}
+.tools__legend{opacity:.7;max-width:720px;margin-left:auto;margin-right:auto}
